@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bos Anugrah | Links Pro</title>
+    <style>
+        * { margin: 0; padding: 0; box-box-sizing: border-box; }
+
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        /* Foto Profil dengan Efek Glow */
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 4px solid #38bdf8;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        h1 { font-size: 1.6rem; margin-bottom: 8px; letter-spacing: 1px; }
+
+        /* Skill Tags */
+        .skills {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .skill-badge {
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid #38bdf8;
+            color: #38bdf8;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+
+        .links-container {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        /* Tombol Efek Kaca (Glassmorphism) */
+        .link-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            display: block;
+            text-align: center;
+            padding: 16px;
+            margin-bottom: 16px;
+            border-radius: 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: slideIn 0.6s forwards;
+        }
+
+        .link-card:hover {
+            background: rgba(56, 189, 248, 0.2);
+            border-color: #38bdf8;
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Animasi Muncul Berurutan */
+        @keyframes slideIn {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .link-card:nth-child(1) { animation-delay: 0.2s; }
+        .link-card:nth-child(2) { animation-delay: 0.4s; }
+        .link-card:nth-child(3) { animation-delay: 0.6s; }
+        .link-card:nth-child(4) { animation-delay: 0.8s; }
+
+        footer {
+            margin-top: auto;
+            font-size: 0.8rem;
+            color: #64748b;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://github.com/anugerahlouisapriliano-dev.png" alt="Bos Anugrah" class="profile-img">
+    
+    <h1>Bos Anugrah</h1>
+    
+    <div class="skills">
+        <span class="skill-badge">Web Developer</span>
+        <span class="skill-badge">GitHub Pro</span>
+        <span class="skill-badge">Android Specialist</span>
+    </div>
+
+    <div class="links-container">
+        <a href="https://wa.me/6281356653098" target="_blank" class="link-card">📱 WhatsApp Fast Response</a>
+        <a href="https://instagram.com/anugerahlouis" target="_blank" class="link-card">📸 Instagram Official</a>
+        <a href="https://github.com/anugerahlouisapriliano-dev" target="_blank" class="link-card">💻 GitHub Repository</a>
+        <a href="mailto:anugerahlouisapriliano@gmail.com" class="link-card">✉️ Email Business</a>
+    </div>
+
+    <footer>Created by Anugrah</footer>
+
+</body>
+</html>
